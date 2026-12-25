@@ -1,0 +1,8 @@
+{
+  "title": "SAMPahin — Sampahmu, Jadi Nilai",
+  "description": "Platform pengelolaan sampah dan reward untuk aksi yang lebih ramah lingkungan.",
+  "language": "id",
+  "icons": { "icon": "/favicon.svg" },
+  "robots": { "index": true },
+  "accessibility": { "addBypassLinks": true }
+}
